@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img"><title>Adaptive PID for AC voltage regulation</title>
+<rect x="0" y="0" width="1400.00" height="700" rx="0" fill="#0a1c30"/>
+<rect x="62" y="52" width="12.00" height="12" rx="2" fill="#ffbe79"/>
+<text x="89" y="66" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#ffbe79" font-weight="700" text-anchor="start" letter-spacing="2">IEEE ICEPG 2025     /     CONTROL SYSTEMS</text>
+<text x="1338" y="66" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#bdd0df" font-weight="700" text-anchor="end" letter-spacing="1">YUYAO DENG     /     03</text>
+<text x="60" y="146" font-family="Arial, Liberation Sans, sans-serif" font-size="55" fill="#f8fafc" font-weight="700" text-anchor="start" letter-spacing="0">Adaptive PID for AC voltage regulation</text>
+<text x="63" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#bdd0df" font-weight="400" text-anchor="start" letter-spacing="0">Backpropagation neural network    /    MATLAB and Simulink    /    50 Hz target</text>
+<path d="M63 228 L1337 228" fill="none" stroke="#30475f" stroke-width="1"/>
+<text x="60" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="94" fill="#ffbe79" font-weight="700" text-anchor="start" letter-spacing="0">5.06</text>
+<text x="260" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="36" fill="#ffbe79" font-weight="700" text-anchor="start" letter-spacing="0">ms</text>
+<text x="63" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="30" fill="#f8fafc" font-weight="700" text-anchor="start" letter-spacing="0">mean settling time</text>
+<text x="63" y="453" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#bdd0df" font-weight="400" text-anchor="start" letter-spacing="0">Four simulated input conditions</text>
+<text x="63" y="525" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#f8fafc" font-weight="700" text-anchor="start" letter-spacing="0">3 inputs → 5 hidden → 3 gains</text>
+<text x="63" y="563" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#bdd0df" font-weight="400" text-anchor="start" letter-spacing="0">The network adjusts Kp, Ki and Kd.</text>
+<text x="577" y="285" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#bdd0df" font-weight="700" text-anchor="start" letter-spacing="1">INPUT</text>
+<text x="985" y="285" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#bdd0df" font-weight="700" text-anchor="end" letter-spacing="1">SETTLING</text>
+<text x="1336" y="285" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#bdd0df" font-weight="700" text-anchor="end" letter-spacing="1">OUTPUT FREQUENCY</text>
+<path d="M577 309 L1337 309" fill="none" stroke="#30475f" stroke-width="1"/>
+<text x="577" y="349" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#f8fafc" font-weight="400" text-anchor="start" letter-spacing="0">200 V / 48 Hz</text>
+<text x="985" y="349" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#ffbe79" font-weight="700" text-anchor="end" letter-spacing="0">5.076 ms</text>
+<text x="1336" y="349" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="400" text-anchor="end" letter-spacing="0">49.586 Hz</text>
+<path d="M577 374 L1337 374" fill="none" stroke="#30475f" stroke-width="1"/>
+<text x="577" y="414" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#f8fafc" font-weight="400" text-anchor="start" letter-spacing="0">220 V / 50 Hz</text>
+<text x="985" y="414" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#ffbe79" font-weight="700" text-anchor="end" letter-spacing="0">5.021 ms</text>
+<text x="1336" y="414" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="400" text-anchor="end" letter-spacing="0">50.209 Hz</text>
+<path d="M577 439 L1337 439" fill="none" stroke="#30475f" stroke-width="1"/>
+<text x="577" y="479" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#f8fafc" font-weight="400" text-anchor="start" letter-spacing="0">230 V / 52 Hz</text>
+<text x="985" y="479" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#ffbe79" font-weight="700" text-anchor="end" letter-spacing="0">5.073 ms</text>
+<text x="1336" y="479" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="400" text-anchor="end" letter-spacing="0">49.931 Hz</text>
+<path d="M577 504 L1337 504" fill="none" stroke="#30475f" stroke-width="1"/>
+<text x="577" y="544" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#f8fafc" font-weight="400" text-anchor="start" letter-spacing="0">240 V / 55 Hz</text>
+<text x="985" y="544" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#ffbe79" font-weight="700" text-anchor="end" letter-spacing="0">5.076 ms</text>
+<text x="1336" y="544" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="400" text-anchor="end" letter-spacing="0">49.586 Hz</text>
+<path d="M63 609 L1337 609" fill="none" stroke="#30475f" stroke-width="1"/>
+<text x="63" y="656" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#bdd0df" font-weight="400" text-anchor="start" letter-spacing="0">Source    /    Li, Zhang, Deng and Li, IEEE ICEPG 2025, pp. 735–740, Table 1    /    All measurements shown are simulations.</text>
+</svg>

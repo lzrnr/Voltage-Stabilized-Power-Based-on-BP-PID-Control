@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="474" viewBox="0 0 1400 474"><title>Closed-loop voltage control</title>
+<rect x="0" y="0" width="1400.00" height="474" rx="0" fill="#f1f5f9"/>
+<text x="55" y="49" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#345572" font-weight="700" text-anchor="start" letter-spacing="2">CONTROL LOOP</text>
+<text x="55" y="90" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#0a1c30" font-weight="700" text-anchor="start" letter-spacing="0">Voltage reference</text>
+<path d="M143 105 L143 207" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="143,207 137,197 149,197" fill="#0a1c30"/>
+<rect x="46" y="210" width="248.00" height="96" rx="9" fill="#0a1c30"/>
+<text x="170.0" y="250" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="700" text-anchor="middle" letter-spacing="0">Tracking error</text>
+<text x="170.0" y="284" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#bdd0df" font-weight="400" text-anchor="middle" letter-spacing="0">Reference − output</text>
+<rect x="370" y="53" width="286.00" height="96" rx="9" fill="#125457"/>
+<text x="513.0" y="93" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="700" text-anchor="middle" letter-spacing="0">Neural network</text>
+<text x="513.0" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#bdd0df" font-weight="400" text-anchor="middle" letter-spacing="0">3 inputs · 5 hidden units</text>
+<rect x="411" y="210" width="204.00" height="96" rx="9" fill="#0a1c30"/>
+<text x="513.0" y="250" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="700" text-anchor="middle" letter-spacing="0">PID</text>
+<text x="513.0" y="284" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#bdd0df" font-weight="400" text-anchor="middle" letter-spacing="0">1 ms sample time</text>
+<rect x="733" y="210" width="189.00" height="96" rx="9" fill="#0a1c30"/>
+<text x="827.5" y="250" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="700" text-anchor="middle" letter-spacing="0">PWM</text>
+<text x="827.5" y="284" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#bdd0df" font-weight="400" text-anchor="middle" letter-spacing="0">Duty cycle</text>
+<rect x="1018" y="210" width="248.00" height="96" rx="9" fill="#0a1c30"/>
+<text x="1142.0" y="250" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#f8fafc" font-weight="700" text-anchor="middle" letter-spacing="0">Power stage</text>
+<text x="1142.0" y="284" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#bdd0df" font-weight="400" text-anchor="middle" letter-spacing="0">Inverter + RLC filter</text>
+<path d="M294 258 L408 258" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="408,258 398,252 398,264" fill="#0a1c30"/>
+<path d="M513 149 L513 207" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="513,207 507,197 519,197" fill="#0a1c30"/>
+<text x="532" y="187" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#0a1c30" font-weight="700" text-anchor="start" letter-spacing="0">Kp, Ki, Kd</text>
+<path d="M615 258 L730 258" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="730,258 720,252 720,264" fill="#0a1c30"/>
+<path d="M922 258 L1015 258" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="1015,258 1005,252 1005,264" fill="#0a1c30"/>
+<path d="M345 258 L345 101" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<path d="M345 101 L367 101" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="367,101 357,95 357,107" fill="#0a1c30"/>
+<path d="M143 121 L285 121" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<path d="M285 121 L285 75" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<path d="M285 75 L367 75" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="367,75 357,69 357,81" fill="#0a1c30"/>
+<path d="M320 395 L320 131" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<path d="M320 131 L367 131" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="367,131 357,125 357,137" fill="#0a1c30"/>
+<circle cx="143" cy="121" r="5" fill="#0a1c30"/>
+<circle cx="345" cy="258" r="5" fill="#0a1c30"/>
+<circle cx="320" cy="395" r="5" fill="#0a1c30"/>
+<text x="686" y="90" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#0a1c30" font-weight="700" text-anchor="start" letter-spacing="0">Network inputs</text>
+<text x="686" y="124" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#345572" font-weight="400" text-anchor="start" letter-spacing="0">Reference voltage, measured output and tracking error</text>
+<path d="M1266 258 L1350 258" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="1350,258 1340,252 1340,264" fill="#0a1c30"/>
+<path d="M1305 258 L1305 395" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<path d="M1305 395 L143 395" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<path d="M143 395 L143 309" fill="none" stroke="#0a1c30" stroke-width="3"/>
+<polygon points="143,309 137,319 149,319" fill="#0a1c30"/>
+<text x="710" y="434" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#0a1c30" font-weight="700" text-anchor="middle" letter-spacing="0">Measured AC output</text>
+</svg>
